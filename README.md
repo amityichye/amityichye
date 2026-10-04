@@ -1,30 +1,57 @@
 # 👋 Hi, I'm Amit Yichye
 
-🎓 **Business & Information Systems Student** at Peres Academic Center  
-💻 Aspiring **Data Analyst / Business Analyst / Product Manager**  
-🚀 Passionate about combining **technology, data, and business** to create smart solutions  
+🎓 **MBA | B.A. in Business Administration & Management Information Systems**  
+🤖 MBA specialization in **Artificial Intelligence Innovation**  
+📱 B.A. specialization in **Digital Marketing**  
+💡 Interested in **Business Analysis, Data, Information Systems & Technology**
+
+I enjoy combining business understanding with technology and data to build practical solutions to real-world problems.
 
 ---
 
-## 🔧 Skills & Tools
-- 💻 **Programming & Databases:** Python, SQL, JavaScript, Node.js, MySQL, HTML5, CSS  
-- 📊 **Data & BI:** Tableau, Excel (advanced), Business Intelligence concepts  
-- 🛠️ **Systems Analysis & Design:** UML diagrams, Use Cases, Class & Sequence diagrams, 3-layer architecture (UI, Domain, Infrastructure)  
-- 🌐 **Other:** Git/GitHub, Project Management, Team Leadership  
+## 🛠 Skills & Technologies
+
+- 📊 **Data & Analytics:** SQL, Excel, Tableau, Business Intelligence
+- 💻 **Development:** JavaScript, TypeScript, React, Node.js, Express, HTML, CSS
+- 🗄️ **Databases:** MySQL, Prisma
+- 🧩 **Systems & Business Analysis:** Requirements Analysis, UML, Use Cases, System Design
+- 🔧 **Tools:** Git, GitHub, Vercel, Railway
+- 💼 **Professional:** Project Management, Problem Solving, Team Leadership
 
 ---
 
-## 📂 Featured Projects
-✨ Here are some of my academic & personal projects:  
-- 🧥 **Smart Wardrobe Optimization System** – AI-powered wardrobe management & outfit recommendation system.  
-- 📊 **REL BIKINI Dashboards** – Interactive Tableau dashboards for sales and customer analysis.  
-- 🌐 **Web Development Projects** – Node.js + MySQL backend with interactive HTML/CSS/JS frontends.  
+## 🚀 Featured Project
+
+### 🏥 Notnim Tikva – Volunteer Management System
+
+A full-stack information system designed to manage the complete volunteer lifecycle for a nonprofit organization — from onboarding and document approval to activity assignments, attendance tracking and reporting.
+
+**Key features:**
+- Role-based access for administrators, coordinators and volunteers
+- Volunteer onboarding and document management
+- Activity and availability management
+- Automated eligibility checks for volunteer assignments
+- Attendance tracking and reporting
+- Authentication, authorization and security mechanisms
+- Automated testing
+
+**Tech Stack:** React · TypeScript · Node.js · Express · MySQL · Prisma
+
+🔗 [View Repository](https://github.com/amityichye/Giving-Hope)
 
 ---
 
-## 📫 Let's Connect!
-- [LinkedIn](https://www.linkedin.com/)  
-- 📧 amityichye1234@gmail.com
+## 🌱 Currently Building
+
+I'm expanding my portfolio with projects focused on:
+
+- 📊 Business Intelligence & Data Analytics
+- 🧩 Business & Information Systems Analysis
+- 🤖 AI-powered business solutions
+
 ---
 
- *Always learning, always building.*  
+## 📫 Let's Connect
+
+- [LinkedIn](https://www.linkedin.com/in/amit-yichye)
+- Portfolio website — Coming Soon
